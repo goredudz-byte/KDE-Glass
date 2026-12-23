@@ -1,0 +1,7 @@
+*
+!/.gitignore
+!/LICENSE
+!/README.md
+!/glass.py
+!/install.sh
+!/library-owners.txt
