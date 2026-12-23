@@ -4,7 +4,7 @@ Experimental tools for capturing and rebuilding the Modern and GlassX Plasma ses
 
 ## License
 
-MIT covers the original migration tools and documentation here. External dependencies and all material collected by capture retain their respective terms. Never commit a private capture.
+GNU Library General Public License version 2 only (`LGPL-2.0-only`, see [LICENSE](LICENSE)) covers the original migration tools and documentation here. External dependencies and all material collected by capture retain their respective terms. Never commit a private capture.
 
 ## Requirements
 

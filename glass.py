@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: LGPL-2.0-only
+# Copyright (c) 2026 KDE Glass contributors
 """Private Arch migration kit. Run through install.sh."""
 import sys, os, subprocess as sp, shutil, tempfile, re, hashlib, json, time
 from pathlib import Path as P
